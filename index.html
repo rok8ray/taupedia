@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Taupedia</title>
+
+<style>
+    body {
+        font-family: "Georgia", "Times New Roman", serif;
+        background-color: #eef0f2;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* Header / Logo */
+    header {
+        background-color: #2f4f4f;
+        color: white;
+        padding: 1rem 2rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    header img.logo {
+        height: 60px;
+        width: 60px;
+        object-fit: contain;
+        border: 1px solid #fff;
+        background-color: #fff;
+        border-radius: 8px;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.2rem;
+        font-weight: normal;
+    }
+
+    main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .intro {
+        max-width: 600px;
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+    }
+
+    a.button {
+        background-color: #2f4f4f;
+        color: white;
+        text-decoration: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 5px;
+        font-size: 1rem;
+        transition: background-color 0.3s;
+    }
+    a.button:hover {
+        background-color: #1c2f2f;
+    }
+
+    footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.85rem;
+        color: #555;
+        background-color: #dfe2e6;
+    }
+</style>
+</head>
+
+<body>
+<header>
+    <!-- LOGO AREA -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Question_mark_green.svg" alt="Taupedia Logo" class="logo">
+    <h1>Taupedia</h1>
+</header>
+
+<main>
+    <p class="intro">
+        Welcome to <b>Taupedia</b>, the ultimate portal for all things Tau!  
+        Explore humorous observations of Tau’s hallway antics, fake-falls, and quantum-inspired theories.  
+        Inspired by Schrödinger's cat, Tau is often in a superposition of fallen and upright states when unobserved.
+    </p>
+
+    <a href="schrodingers-tau.html" class="button">Read Schrödinger's Tau Theory</a>
+</main>
+
+<footer>
+    © 2026 Taupedia (parody)
+</footer>
+</body>
+</html>
